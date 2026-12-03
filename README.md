@@ -10,6 +10,12 @@ Dies ist ein kleines Beispielprojekt für einen Online-Shop. Ich entwickle es, u
 -Git und GitHub
 -MVC-Architektur
 -ViewData, ViewBag und tempData
+-Model, Objects
+-Refaktoring C#
+-Refaktoring JavaScript
+-Session, Cookies, Class in AppConst Folder for CookiesNamesConst and SessionNamesConst
+-BaseController for Basic Function
+-GenericTypes and GenericClass
 -Wiederholung der Grundlagen in HTML und JavaScript 
 
 ## Status
